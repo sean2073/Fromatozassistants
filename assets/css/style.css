@@ -75,6 +75,8 @@ header {
   padding-bottom: 80px;
   overflow: hidden;
   background: #f8f5f2;
+  padding: 120px 0 80px;
+    overflow: hidden;
   /* background: rgba(255,0,0,.1); */
 }
 
@@ -84,12 +86,24 @@ header {
   align-items: center;
   padding: 40px;
   text-align: center;
+  z-index: 5;
+  margin-right: -160px;
 }
+
 .hero-title {
   font-size: clamp(3rem, 6vw, 5rem);
 
   font-size: clamp(2.5rem, 5vw, 4.5rem);
+  z-index: 1;
+
 }
+.hero-title {
+  font-size: clamp(3.5rem, 6vw, 5.5rem);
+  line-height: 1;
+  color: #702a1b;
+}
+
+
 
 .hero-content h1 {
   font-size: 5rem;
@@ -121,7 +135,7 @@ header {
 }
 
 .hero-content p {
-  font-size: 1.3rem;
+  /* font-size: 1.3rem; */
   line-height: 1.8;
   color: #333;
   margin-bottom: 20px;
@@ -130,6 +144,8 @@ header {
   width: 100%;
   text-align: center;
   font-family: "Poppins", sans-serif;
+  max-width: 430px;
+    font-size: 1.15rem;
 }
 
 .hero-bold {
@@ -141,8 +157,12 @@ header {
   position: relative;
   display: flex;
   align-items: center;
+  z-index: 1;
+
   /* background: rgba(0,0,255,.1); */
 }
+
+
 
 .hero-image {
   width: 100%;
@@ -155,8 +175,18 @@ header {
     transparent 100%
   );
   mask-image: radial-gradient(circle at center, black 60%, transparent 100%);
+  border-radius: 18px;
+  object-fit: cover;
+  min-height: 650px;
 }
 
+
+.hero-content,
+.hero-image-container {
+    position: relative;
+    z-index: 5;
+    margin-right: -160px;
+}
 .hero-btn {
   display: inline-block;
   /* margin-top: 20px; */
@@ -192,6 +222,11 @@ header {
   font-weight: bold;
   font-weight: 500;
 }
+
+.accent {
+  color:#000;
+}
+
 
 /* SERVICE SECTION */
 .v-container {
